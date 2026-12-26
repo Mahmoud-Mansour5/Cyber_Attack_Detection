@@ -8,6 +8,9 @@
   <img src="https://img.shields.io/badge/Model-LinearSVC-6a0dad?style=for-the-badge" />
 </p>
 
+![Cyber attack detection dashboard](preview-cyber.png)
+
+
 <p align="center">
   A machine learning–based Network Intrusion Detection System (NIDS) built on the <strong>UNSW-NB15</strong> dataset.<br>
   Uses a full <strong>scikit-learn Pipeline</strong> (RobustScaler → SelectKBest → PCA → LinearSVC) and is deployed as an interactive <strong>Streamlit</strong> web application.
